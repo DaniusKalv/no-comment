@@ -1,0 +1,39 @@
+{
+  "checker": "0.1.0",
+  "repository": "openai/codex",
+  "path": "codex-rs/tui/src/chatwidget.rs",
+  "revision": "f3db17136230eb1613c06906ee78aa6c13619c9f",
+  "commits": 998,
+  "first": {
+    "number": 1,
+    "commit": "31d0d7a305305ad557035a2edcab60b6be5018d8",
+    "date": "2025-04-24",
+    "lines": 387,
+    "comments": 18,
+    "stale_comments": 0
+  },
+  "longest": {
+    "number": 669,
+    "commit": "c6465c1ec203d36e697227b8afa63d0283a6613d",
+    "date": "2026-04-28",
+    "lines": 12456,
+    "comments": 412,
+    "stale_comments": 99
+  },
+  "stalest": {
+    "number": 705,
+    "commit": "95b332c82028b4ef0ee896ebcba2005180feefe3",
+    "date": "2026-05-12",
+    "lines": 10831,
+    "comments": 357,
+    "stale_comments": 128
+  },
+  "last": {
+    "number": 998,
+    "commit": "ff4ed7f65a865accb1f70167ef6b5f597f31b5ac",
+    "date": "2026-12-20",
+    "lines": 2339,
+    "comments": 140,
+    "stale_comments": 51
+  }
+}

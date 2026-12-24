@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" width="760" role="img" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">
+<title>Share of source tokens that are comments</title>
+<text x="0" y="18" font-size="14">Share of source tokens that are comments</text>
+<text x="0" y="61">All-Hands-AI/OpenHands</text>
+<rect x="190" y="49" width="340" height="16" fill="#8b949e" opacity="0.15"/>
+<rect x="190" y="49" width="340" height="16" fill="#d29922"/>
+<text x="542" y="61">12.1%  0.56M tokens</text>
+<text x="0" y="95">sst/opencode</text>
+<rect x="190" y="83" width="340" height="16" fill="#8b949e" opacity="0.15"/>
+<rect x="190" y="83" width="295" height="16" fill="#d29922"/>
+<text x="542" y="95">10.5%  2.91M tokens</text>
+<text x="0" y="129">cline/cline</text>
+<rect x="190" y="117" width="340" height="16" fill="#8b949e" opacity="0.15"/>
+<rect x="190" y="117" width="202" height="16" fill="#d29922"/>
+<text x="542" y="129">7.2%  0.65M tokens</text>
+<text x="0" y="163">openai/codex</text>
+<rect x="190" y="151" width="340" height="16" fill="#8b949e" opacity="0.15"/>
+<rect x="190" y="151" width="145" height="16" fill="#d29922"/>
+<text x="542" y="163">5.2%  1.19M tokens</text>
+<text x="0" y="197">openclaw/openclaw</text>
+<rect x="190" y="185" width="340" height="16" fill="#8b949e" opacity="0.15"/>
+<rect x="190" y="185" width="14" height="16" fill="#d29922"/>
+<text x="542" y="197">0.5%  0.64M tokens</text>
+</svg>

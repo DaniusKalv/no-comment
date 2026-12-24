@@ -1,0 +1,56 @@
+{
+  "encoding": "o200k_base",
+  "checker": "0.1.0",
+  "repositories": [
+    {
+      "repository": "All-Hands-AI/OpenHands",
+      "commit": "e0e833d08c8694f62eed11fe80cf8715852c5023",
+      "date": "2026-12-20",
+      "files": 2767,
+      "files_with_comments": 2050,
+      "tokens": 4622072,
+      "comment_tokens": 561033,
+      "comment_share": 0.1214
+    },
+    {
+      "repository": "cline/cline",
+      "commit": "9989d14323e87ca176c90916100e9437751b9129",
+      "date": "2026-12-16",
+      "files": 3728,
+      "files_with_comments": 2384,
+      "tokens": 9022915,
+      "comment_tokens": 650902,
+      "comment_share": 0.0721
+    },
+    {
+      "repository": "openai/codex",
+      "commit": "f3db17136230eb1613c06906ee78aa6c13619c9f",
+      "date": "2026-12-21",
+      "files": 7834,
+      "files_with_comments": 6220,
+      "tokens": 22973420,
+      "comment_tokens": 1187025,
+      "comment_share": 0.0517
+    },
+    {
+      "repository": "openclaw/openclaw",
+      "commit": "b7af0829cae06dff86caa7fd4d18b71f01147229",
+      "date": "2026-12-21",
+      "files": 62726,
+      "files_with_comments": 6886,
+      "tokens": 129731344,
+      "comment_tokens": 644931,
+      "comment_share": 0.005
+    },
+    {
+      "repository": "sst/opencode",
+      "commit": "c7bf632a94d5d77b40c8a835550f72aad84f5886",
+      "date": "2026-12-21",
+      "files": 9619,
+      "files_with_comments": 7762,
+      "tokens": 27634483,
+      "comment_tokens": 2910441,
+      "comment_share": 0.1053
+    }
+  ]
+}
