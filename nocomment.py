@@ -17,6 +17,7 @@ from pathlib import Path
 
 VERSION = "0.1.0"
 CONFIG_FILE_NAME = ".nocomment"
+SLASH_BEFORE_WINDOWS_DRIVE = re.compile(r"^/(?=[A-Za-z]:)")
 SKILL_NAME = "no-comment"
 AGENT_INSTRUCTION_FILE_NAMES = ("AGENTS.md", "CLAUDE.md")
 PREVIEW_LENGTH = 72
@@ -1008,22 +1009,26 @@ def run_stats(arguments):
     return 0
 
 
+def event_path(text):
+    return Path(SLASH_BEFORE_WINDOWS_DRIVE.sub("", text))
+
+
 def edited_file(payload):
     tool_input = payload.get("tool_input")
     sources = [payload, tool_input if isinstance(tool_input, dict) else {}]
     for source in sources:
         for key in ("file_path", "path", "target_file"):
             if isinstance(source.get(key), str) and source[key]:
-                return Path(source[key])
+                return event_path(source[key])
     return None
 
 
 def hook_root(payload):
     workspace_roots = payload.get("workspace_roots")
     if isinstance(payload.get("cwd"), str) and payload["cwd"]:
-        return Path(payload["cwd"])
+        return event_path(payload["cwd"])
     if isinstance(workspace_roots, list) and workspace_roots and isinstance(workspace_roots[0], str):
-        return Path(workspace_roots[0])
+        return event_path(workspace_roots[0])
     return Path.cwd()
 
 

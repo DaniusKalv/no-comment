@@ -253,6 +253,12 @@ class CommandTests(unittest.TestCase):
             (self.root / nocomment.CONFIG_FILE_NAME).write_text("", encoding="utf-8")
             self.assertEqual(1, run_command(["check"])[0])
 
+    def test_hook_event_paths_may_have_a_slash_before_the_windows_drive(self):
+        expected = Path("c:/work/app")
+        self.assertEqual(expected, nocomment.hook_root({"workspace_roots": ["/c:/work/app"]}))
+        self.assertEqual(expected, nocomment.hook_root({"cwd": "/c:/work/app"}))
+        self.assertEqual(expected, nocomment.edited_file({"file_path": "/c:/work/app"}))
+
     @unittest.skipUnless(shutil.which("git"), "needs git")
     def test_cursor_stop_hook_sends_a_followup_about_changed_files(self):
         subprocess.run(["git", "init", "--quiet", str(self.root)], check=True)
