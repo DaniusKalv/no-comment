@@ -18,7 +18,7 @@ class StaleCommentTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             self.git(folder, "init", "--quiet")
             for text in texts:
-                (Path(folder) / FILE_NAME).write_text(text, encoding="utf-8", newline="\n")
+                (Path(folder) / FILE_NAME).write_bytes(text.encode("utf-8"))
                 self.git(folder, "add", FILE_NAME)
                 self.git(folder, "commit", "--quiet", "--message", "change")
             return stale_comments.file_versions(folder, FILE_NAME)[-1].stale

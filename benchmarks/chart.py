@@ -61,7 +61,7 @@ def main(argv=None):
     arguments = parser.parse_args(argv)
     result = json.loads(arguments.result.read_text(encoding="utf-8"))
     title = "Share of source tokens that are comments"
-    arguments.out.write_text(bar_chart(title, read_cost_rows(result)), encoding="utf-8", newline="\n")
+    arguments.out.write_bytes(bar_chart(title, read_cost_rows(result)).encode("utf-8"))
     print(arguments.out)
     return 0
 
