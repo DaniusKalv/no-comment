@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "no-comment",
+  "description": "An agent skill that bans code comments.",
+  "owner": {
+    "name": "Danius Kalvaitis",
+    "url": "https://github.com/DaniusKalv"
+  },
+  "plugins": [
+    {
+      "name": "no-comment",
+      "description": "An agent skill that bans code comments.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

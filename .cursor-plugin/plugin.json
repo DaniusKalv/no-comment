@@ -1,0 +1,15 @@
+{
+  "name": "no-comment",
+  "displayName": "No Comment",
+  "version": "0.1.0",
+  "description": "An agent skill that bans code comments.",
+  "author": {
+    "name": "Danius Kalvaitis"
+  },
+  "homepage": "https://github.com/DaniusKalv/no-comment",
+  "repository": "https://github.com/DaniusKalv/no-comment",
+  "license": "MIT",
+  "keywords": ["code-comments", "self-documenting-code", "clean-code", "context-engineering"],
+  "logo": "docs/img/logo.png",
+  "skills": "./skills/"
+}
