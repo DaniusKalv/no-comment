@@ -6,7 +6,7 @@
 *Code moves. Comments don't.*
 
 [![comments 0](https://img.shields.io/badge/comments-0-f5d90a)](https://github.com/DaniusKalv/no-comment)
-[![test](https://github.com/DaniusKalv/no-comment/actions/workflows/test.yml/badge.svg)](https://github.com/DaniusKalv/no-comment/actions/workflows/test.yml)
+[![CI](https://github.com/DaniusKalv/no-comment/actions/workflows/test.yml/badge.svg)](https://github.com/DaniusKalv/no-comment/actions/workflows/test.yml)
 
 ![Code rain where only the comments are readable. They fall away, clear names replace the last one and its slashes form the no // logo.](docs/img/hero.gif)
 
