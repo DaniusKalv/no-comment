@@ -1,0 +1,13 @@
+name: no-comment
+
+on:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: pipx run --spec git+https://github.com/DaniusKalv/no-comment@v0.1.0 nocomment check --base origin/${{ github.base_ref }}

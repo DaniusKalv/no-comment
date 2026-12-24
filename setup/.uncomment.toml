@@ -1,0 +1,15 @@
+[global]
+remove_todos = true
+remove_fixme = true
+remove_docs = true
+use_default_ignores = true
+preserve_patterns = [
+  "SAFETY:",
+  "ktlint-disable",
+  "@formatter:",
+  "ReSharper ",
+  "-*- coding",
+  "type: ",
+  "@vitest-environment",
+  "@jest-environment",
+]
