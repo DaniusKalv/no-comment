@@ -7,9 +7,9 @@
 
 ![Code rain where only the comments are readable. They fall away, clear names replace the last one and its slashes form the no // logo.](docs/img/hero.gif)
 
-<sub>Real comments from [chatwidget.rs](https://github.com/openai/codex/blob/95b332c82028b4ef0ee896ebcba2005180feefe3/codex-rs/tui/src/chatwidget.rs) in openai/codex. Red ones are older than the code under them.</sub>
-
 </div>
+
+*Real comments from [chatwidget.rs](https://github.com/openai/codex/blob/95b332c82028b4ef0ee896ebcba2005180feefe3/codex-rs/tui/src/chatwidget.rs) in openai/codex. Red ones are older than the code under them.*
 
 ---
 
