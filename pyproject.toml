@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "no-comment"
+version = "0.1.0"
+description = "Find code comments that are not license headers or tool directives."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Danius Kalvaitis" }]
+keywords = ["code-comments", "self-documenting-code", "coding-agents", "agent-skills", "lint"]
+
+[project.urls]
+Repository = "https://github.com/DaniusKalv/no-comment"
+
+[project.scripts]
+nocomment = "nocomment:main"
+
+[tool.setuptools]
+py-modules = ["nocomment"]

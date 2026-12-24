@@ -1,0 +1,6 @@
+- id: no-comment
+  name: no comment
+  description: Fail on code comments that are not license headers or tool directives.
+  entry: nocomment check
+  language: python
+  types: [text]
